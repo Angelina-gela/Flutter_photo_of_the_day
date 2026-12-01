@@ -1,17 +1,33 @@
-# photo_of_the_day_kuznetsova
+# Лабораторная работа №8. Приложение «Фото дня»
 
-A new Flutter project.
+**Автор:** Кузнецова Ангелина, группа [ИСП-242], дата сдачи: [01.12.2026]
 
-## Getting Started
+## Описание
+Приложение на Flutter, демонстрирующее асинхронное программирование (async/await). Загружает случайные фотографии (собаки или пейзажи) с имитацией сетевой задержки.
 
-This project is a starting point for a Flutter application.
+## Стек и версии
+*   Flutter 3.x
+*   Dart 3.x
+*   Платформа: Web (Chrome)
+*   Пакет: http (для сетевых запросов)
 
-A few resources to get you started if this is your first Flutter project:
+## Скриншот приложения
+![Скриншот](img/step2_Kuznetsova.png)
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+## Структура проекта
+*   `lib/main.dart` — точка входа, настройка темы и запуск приложения.
+*   `lib/photo_page.dart` — главный экран с логикой загрузки фото.
+*   `assets/images/` — локальные фотографии (photo1.jpg, photo2.jpg, photo3.jpg).
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## Как запустить
+1. Клонировать репозиторий: `git clone https://github.com/Angelina-gela/Flutter_photo_of_the_day`
+2. Перейти в папку проекта: `cd photo_of_the_day_kuznetsova`
+3. Выполнить: `flutter pub get`
+4. Запустить: `flutter run -d chrome`
+
+## Что изучили
+1. Как работает асинхронность в Dart (`Future`, `async`, `await`).
+2. Как обрабатывать ошибки в асинхронном коде через `try/catch`.
+3. Как делать HTTP-запросы с помощью пакета `http`.
+4. Как использовать `setState` для отображения состояния загрузки (крутилки).
+5. Как подключать и отображать локальные изображения из папки `assets`.
